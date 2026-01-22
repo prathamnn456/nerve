@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/nerve/static/css/main.0b97ad84.css",
+    "main.js": "/nerve/static/js/main.f1b1973e.js",
+    "index.html": "/nerve/index.html",
+    "main.0b97ad84.css.map": "/nerve/static/css/main.0b97ad84.css.map",
+    "main.f1b1973e.js.map": "/nerve/static/js/main.f1b1973e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0b97ad84.css",
+    "static/js/main.f1b1973e.js"
+  ]
+}
